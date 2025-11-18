@@ -1,13 +1,13 @@
 # 👋 Hi there, I'm Dev Sehgal!
 
-🎓 Computer Science Undergrad | 💡 Problem Solver | 💻 Aspiring Software Developer/Software Engineer  
+🎓 Artificial Intelligence and Data Science Undergrad | 💡 Problem Solver | 💻 Aspiring Software Developer/Software Engineer  
 🔭 Passionate about C++, Python, DSA, and AI   
 
 ---
 
 ## 🚀 About Me
 
-I'm a self-driven Computer Science student specializing in **Artificial Intelligence and Data Science**, with a knack for building smart, real-world applications.  
+I'm a self-driven **Artificial Intelligence and Data Science** graduate, with a knack for building smart, real-world applications.  
 My coding journey started with **C++**, and since then, I've explored **Python**, **C#**, and **JavaScript**, building everything from **voice assistants** to **web apps**.
 
 - 🛠️ Skilled in: `C++` `Python` `C#` `MongoDB` `PostgreSQL` `HTML/CSS` `Git`  
@@ -21,7 +21,6 @@ My coding journey started with **C++**, and since then, I've explored **Python**
 
 - ♟️ I play chess to sharpen my logic  
 - 🏸 Badminton & Cricket keep me agile  
-- 🎧 Music fuels my code  
 - 🔍 Always exploring new tech!
 
 ---
