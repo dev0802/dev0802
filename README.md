@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Dev Sehgal!
 
 🎓 Computer Science Undergrad | 💡 Problem Solver | 💻 Aspiring Software Developer/Software Engineer  
-🔭 Passionate about C++, Python, DSA, and AI | 🧠 Voice Assistant Creator  
+🔭 Passionate about C++, Python, DSA, and AI  
 
 ---
 
@@ -10,8 +10,8 @@
 I'm a self-driven Computer Science student specializing in **Artificial Intelligence and Data Science**, with a knack for building smart, real-world applications.  
 My coding journey started with **C++**, and since then, I've explored **Python**, **C#**, and **JavaScript**, building everything from **voice assistants** to **web apps**.
 
-- 🛠️ Skilled in: `C++` `Python` `C#` `MongoDB` `HTML/CSS` `Git`  
-- 💼 Frameworks & Tools: `.NET Framework`, `WPF`, `GitHub`  
+- 🛠️ Skilled in: `C++` `Python` `C#` `MongoDB` `PostgeSQL` `JavaScript` `HTML/CSS` `Git`  
+- 💼 Frameworks & Tools: `.NET Framework`, `WPF`, `GitHub`, `Angular JS`, `React JS`, `Node JS`, `Express JS`
 - 📚 Core CS: `OOP`, `DSA`, `Operating Systems`  
 - 🌐 Multilingual: English, Hindi, Punjabi  
 
