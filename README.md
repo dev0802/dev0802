@@ -38,7 +38,7 @@ Currently, I'm particularly interested in:
 
 ### 🗄️ Database
 
-`PostgreSQL` `JSONB`
+`PostgreSQL`
 
 ### 🤖 AI & LLM
 
