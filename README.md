@@ -1,43 +1,139 @@
-# 👋 Hi there, I'm Dev Sehgal!
+# 👋 Hi, I'm Dev Sehgal!
 
-🎓 Artificial Intelligence and Data Science Undergrad | 💡 Problem Solver | 💻 Aspiring Software Developer/Software Engineer  
-🔭 Passionate about C++, Python, DSA, and AI   
+💻 **B.Tech — Artificial Intelligence & Data Science** | 🚀 **Full Stack Developer** | 🤖 **Generative AI & LLM Enthusiast**
+🧩 **Problem Solver** | 🛠️ Building practical, AI-powered applications
 
 ---
 
 ## 🚀 About Me
 
-I'm a self-driven **Artificial Intelligence and Data Science** graduate, with a knack for building smart, real-world applications.  
-My coding journey started with **C++**, and since then, I've explored **Python**, **C#**, and **JavaScript**, building everything from **voice assistants** to **web apps**.
+I'm a **B.Tech graduate specializing in Artificial Intelligence & Data Science**, with hands-on experience in **Full Stack Development, Generative AI, and client-facing software support**.
 
-- 🛠️ Skilled in: `C++` `Python` `C#` `MongoDB` `PostgreSQL` `HTML/CSS` `Git`  
-- 💼 Frameworks & Tools: `.NET Framework`, `WPF`, `GitHub`, `Angular JS`, `React JS`, `Node JS`, `Express JS`  
-- 📚 Core CS: `OOP`, `DSA`, `Operating Systems`  
-- 🌐 Multilingual: English, Hindi, Punjabi  
+I enjoy building real-world applications using **React.js, Node.js, Express.js, PostgreSQL, REST APIs, and LLM-based technologies**.
 
----
+Currently, I'm particularly interested in:
 
-## 🎯 Fun Facts
-
-- ♟️ I play chess to sharpen my logic  
-- 🏸 Badminton & Cricket keep me agile  
-- 🔍 Always exploring new tech!
+* 🤖 Generative AI & Large Language Models
+* 🧠 AI Agents, RAG & Context Engineering
+* 🔌 Model Context Protocol (MCP)
+* 🌐 Full Stack Web Development
+* ⚡ Building scalable and reliable backend systems
+* 🧩 Problem Solving, OOP & DSA
 
 ---
 
-## 🤝 Let's Connect!
+## 🛠️ Tech Stack
 
-- 📧 devsehgal121@gmail.com  
-- 🔗 [LinkedIn](https://linkedin.com/in/dev-sehgal-588200269)  
-- 🗂️ [Resume](https://github.com/dev0802)
+### 💻 Programming
+
+`C++`
+
+### 🎨 Frontend
+
+`HTML` `CSS` `React.js`
+
+### ⚙️ Backend
+
+`Node.js` `Express.js` `REST APIs`
+
+### 🗄️ Database
+
+`PostgreSQL` `JSONB`
+
+### 🤖 AI & LLM
+
+`Generative AI` `LLMs` `AI Agents` `RAG` `Prompt Engineering` `Context Engineering` `MCP` `Ollama` `Llama 3`
+
+### 🔧 Tools
+
+`Git` `GitHub` `VS Code` `Postman` `Visual Studio` `Jest`
+
+### 🧠 Core Concepts
+
+`OOP` `DSA` `Backend Architecture` `Authentication` `Testing`
 
 ---
 
-⭐ *If you like what I do, consider following me and dropping a ⭐ on my projects!*
+## 💼 Experience
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dev0802&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=dev0802&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dev0802&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Software Development & Client Support — BrandEase
+
+**Jul 2025 – Present · Remote**
+
+* Collaborated on software development, application management, and operational support.
+* Provided real-time client support by troubleshooting bugs and resolving technical issues.
+* Monitored application performance and contributed to platform reliability and continuous improvement.
+* Worked with cross-functional teams to resolve system and user-related issues.
+* Gained exposure to industry-standard development practices while working under mentorship from **IIT & BITS Pilani alumni**.
+
+---
+
+## 🔥 Featured Project
+
+### 💎 Inventra — Full-Stack Jewelry Inventory & Billing System
+
+**React.js · Node.js · Express.js · PostgreSQL · Ollama/Llama 3**
+
+A full-stack web application rebuilt from a legacy desktop-based jewelry inventory system.
+
+**Key Features:**
+
+* 📦 Product inventory management
+* 🧾 Invoice & billing management
+* 🔐 JWT authentication with HttpOnly cookies
+* 👥 Role-based access control
+* 🔢 Concurrency-safe invoice numbering using PostgreSQL advisory locks
+* 📊 Stock & sales reporting with PostgreSQL JSONB aggregation
+* 📑 Excel/PDF report exports
+* 🤖 AI-powered chatbot using Ollama/Llama 3
+* 🧠 Hybrid regex-first + LLM routing architecture
+* 📝 Winston-based application logging
+* 🧪 Jest/RTL automated testing
+
+---
+
+## 🤖 AI Interests
+
+I'm actively exploring modern AI development workflows including:
+
+**LLMs → Prompt Engineering → RAG → Context Engineering → AI Agents → MCP → Local LLM Deployment**
+
+I’m particularly interested in combining **traditional software engineering with AI** to build applications that are actually useful in production.
+
+---
+
+## 📜 Certifications
+
+* **Claude 101** — Anthropic
+* **AI Fluency: Framework & Foundations** — Anthropic
+* **Introduction to Model Context Protocol** — MCP training
+
+---
+
+## 🎯 What I'm Looking For
+
+I'm open to opportunities in:
+
+**Software Development · Full Stack Development · Backend Development · AI/GenAI Engineering**
+
+I'm always interested in building, learning, and solving challenging problems.
+
+---
+
+## ⚡ Fun Facts
+
+* 🏏 I enjoy playing cricket
+* 💡 I like exploring new technologies
+* 🧩 I enjoy solving programming problems
+* 🤖 Always experimenting with new AI tools and workflows
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** [devsehgal121@gmail.com](mailto:devsehgal121@gmail.com)
+💼 **LinkedIn:** [linkedin.com/in/devsehgal08](https://www.linkedin.com/in/devsehgal08/)
+
+---
+
+⭐ **If you find my projects interesting, feel free to explore my repositories!**
